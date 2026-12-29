@@ -5,11 +5,12 @@
 #   ......
 # 9 * 1 = 9 .......... 9 * 9 = 81
 
-num1 = 2
+num1 = ""
 
-for code in range(9):
-    print((num1) + code, end=" ")
-for i in range(1,10):
+for code in range(2,10):
+    num1 = code
+    print()
+    
+    for i in range(1,10):
         num2 = num1 * i
-        print(f"{num1} * {i} = {num2}", end=" ")
-print()
+        print(f"{num1} * {i} = {num2}", end=", ")
