@@ -3,30 +3,34 @@
 num1 = input("값: ")
 if  not num1.isdigit() :
     print("잘못된 입력입니다.")
-    if not num1.isdigit() :
-        exit()
+    exit()
     
 
 oper = input("연산자: ")
 op = ["+","-","*","/"]
 if oper not in op :
     print("잘못된 입력입니다.")
-    if oper not in op:
-        exit()
+    exit()
 
 num2 = input("값: ")
 if not num2.isdigit() :
     print("잘못된 입력입니다.")
-    if not num2.isdigit() :
-        exit()
+    exit()
+
+num1_i = int(num1)
+num2_i = int(num2)
+
+if num2_i == 0 and oper == "/" :
+            print("0으로 나눌수 없습니다.")
+            exit()
 
 if oper == "+" :
-    print("값: ", num1 + num2)
+    result = num1_i + num2_i
 elif oper == "-" :
-    print("값: ", num1 - num2)
+    result = num1_i - num2_i
 elif oper == "*" :
-    print("값: ", num1 * num2)
+    result = num1_i * num2_i
 elif oper == "/" :
-    if num2 == 0 :
-            print("0으로 나눌수 없습니다.")
-    print("값: ", num1 / num2)
+    result = num1_i / num2_i
+
+print(f"결과 :",result)
