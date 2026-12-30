@@ -23,3 +23,10 @@ print(len(jumsu_list))
 print("타입 = ", type(jumsu_list))
 print("타입 = ", type(subject_list))
 print("타입 = ", type(my_list))
+
+# 리스트에 저장된 모든 요소를 액세스
+for i in jumsu_list:
+    print(i)
+
+for i in subject_list:
+    print(i)
