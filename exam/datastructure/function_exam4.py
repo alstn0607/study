@@ -101,3 +101,31 @@ def rectangle():
     height = int(input("세로 : "))
     surface = width * height
     print(f"가로:{width} 세로:{height} 사강형의 면적은 {surface} 입니다.")
+
+def triangle():
+    width = int(input("밑변: "))
+    height = int(input("높이: "))
+    sulface = int(input("면적: "))
+    print(f"가로:{width} 세로:{height} 삼각형의 면적은 {sulface}입니다.")
+
+def circle():
+    r = int(input("반지름 : "))
+    sulface = r * r * 3.14
+    print(f"반지름 : {r} 인 원의 면적은 {sulface} 입니다.")
+
+def main():
+    while True: #무한반복
+        print("1.사각형")
+        print("2.원")
+        print("3.삼각형")
+        print("4.종료")
+        sel = input("선택: ")
+        if sel == "1":
+            rectangle()
+        elif sel == "2":
+            circle()
+        elif sel == "3":
+            triangle()
+        else:
+            break #while 종료 -> 함수 종료
+    
