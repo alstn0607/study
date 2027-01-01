@@ -14,8 +14,16 @@
 num_list = []
 for i in range(2,10):
     num_list.append(i)
+
 num1 = input("단: ")
+
 if not num1.isdigit():
     print("숫자를 입력해 주세요")
 elif int(num1) not in num_list:
     print("잘못된 숫자가 입력되었습니다.")
+    exit()
+else :
+    num1 = int(num1)
+    for e in range (1,10):
+        num2 = num1 * e
+        print("%d * %d = %d\t" % (num1, e, num2), end="\n")
